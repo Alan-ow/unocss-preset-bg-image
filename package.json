@@ -1,0 +1,38 @@
+{
+  "name": "unocss-preset-bg-image",
+  "version": "0.1.0",
+  "description": "UnoCSS preset for convention-based background images",
+  "type": "module",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "unocss": ">=66 <67"
+  },
+  "dependencies": {
+    "image-size": "2.0.2"
+  },
+  "devDependencies": {
+    "unocss": "66.1.0"
+  },
+  "keywords": [
+    "unocss",
+    "preset",
+    "background-image"
+  ],
+  "license": "MIT"
+}
